@@ -1,21 +1,19 @@
-# TÍTULO DO PROJETO
+# JOGO DA COBRINHA
 
 `PPC-CC: PUC Poços de Caldas - Ciência da Computação`
 
-`Disciplina: NOME DA DISCIPLINA`
+`Disciplina: ENGENHARIA DE APLICAÇÕES MÓVEIS`
 
-`20XX - Semestre XX`
+`2026 - Semestre 02`
 
 ## Integrantes
 
-- Jeff Bezos (Usuário GitHub - E-mail GitHub)
-- Bill Gates (Usuário GitHub - E-mail GitHub)
-- Larry Ellison (Usuário GitHub - E-mail GitHub)
-- Mark Zuckerberg (Usuário GitHub - E-mail GitHub)
+- Vinícius Dal Monte Moraes (ViDalMonte - vinicius.dmm9@gmail.com)
+- João Otávio Firmiano Ribeiro Batista (JoaoOtavioBatista - joaootaviofrb@gmail.com)
 
 ## Professor
 
-- Mestre Yoda
+- Will Ricardo Ricardo dos Santos Machado
 
 <BR/>
 <i>*Os conteúdos a serem entregues são alinhados conforme solicitado pelo(a) professor(a) da disciplina.</i>
