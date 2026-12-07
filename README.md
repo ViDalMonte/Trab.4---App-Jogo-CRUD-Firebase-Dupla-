@@ -15,6 +15,13 @@
 
 - Will Ricardo Ricardo dos Santos Machado
 
+## Código QR do projeto 
+
+<img width="294" height="294" alt="image" src="https://github.com/user-attachments/assets/0078b2a9-ce1a-4e2f-b14b-cac00e9aee59" />
+
+exp://u.expo.dev/933fd9c0-1666-11e7-afca-d980795c5824?runtime-version=exposdk%3A56.0.0&channel-name=production&snack=%40joaootavio12%2Fapp-jogo-crud-firebase-dupla&snack-channel=kRNC1kLoPT
+
+
 
 # Descrição
 
