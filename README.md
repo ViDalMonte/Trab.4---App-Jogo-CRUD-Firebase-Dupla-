@@ -70,3 +70,7 @@ O objetivo é um jogo clássico com um diferencial: cada jogador tem uma conta, 
 
 <a href="src/src"> Código Fonte</a>
 
+# Presentation
+
+Ao entrar na pasta, clicar em "view raw" para fazer download do vídeo
+
