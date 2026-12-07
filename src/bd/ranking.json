@@ -1,0 +1,74 @@
+{
+  "MMvHUL0Pfnc4Goxq9WJ3stpWuLk1": {
+    "atualizadoEm": "2026-12-06T22:32:07.448Z",
+    "pontuacao": 40,
+    "ultimaPontuacao": 40,
+    "uid": "MMvHUL0Pfnc4Goxq9WJ3stpWuLk1",
+    "nome": "Teste 4",
+    "partidas": 1
+  },
+  "TkMwyOmHVhXWlCuBPra7s97tOPD2": {
+    "nome": "vini",
+    "uid": "TkMwyOmHVhXWlCuBPra7s97tOPD2",
+    "atualizadoEm": "2026-12-06T21:17:57.247Z",
+    "pontuacao": 400,
+    "ultimaPontuacao": 0,
+    "partidas": 8
+  },
+  "aZbkLxQMh3ezx7uNKDhFSCP3e1K3": {
+    "nome": "Teste 5",
+    "pontuacao": 20,
+    "uid": "aZbkLxQMh3ezx7uNKDhFSCP3e1K3",
+    "atualizadoEm": "2026-12-06T22:33:04.963Z",
+    "ultimaPontuacao": 20,
+    "partidas": 1
+  },
+  "dYqgAj09PwamyAb6u3YjyymCZkr1": {
+    "partidas": 5,
+    "nome": "Tavao",
+    "pontuacao": 50,
+    "uid": "dYqgAj09PwamyAb6u3YjyymCZkr1",
+    "atualizadoEm": "2026-12-06T22:24:54.611Z",
+    "ultimaPontuacao": 50
+  },
+  "k61QvhymZdcNlZMSilxe291Mx9R2": {
+    "nome": "Teste 2",
+    "uid": "k61QvhymZdcNlZMSilxe291Mx9R2",
+    "atualizadoEm": "2026-12-06T22:28:04.450Z",
+    "partidas": 1,
+    "ultimaPontuacao": 80,
+    "pontuacao": 80
+  },
+  "qkXdQOw2IQWbvheXExxRUpIgpEx2": {
+    "nome": "Teste 3",
+    "atualizadoEm": "2026-12-06T22:30:54.264Z",
+    "uid": "qkXdQOw2IQWbvheXExxRUpIgpEx2",
+    "ultimaPontuacao": 330,
+    "pontuacao": 330,
+    "partidas": 1
+  },
+  "w7T2wbhzDoNcV8P3AQBP1mlouwt1": {
+    "atualizadoEm": "2026-12-06T22:33:41.714Z",
+    "partidas": 1,
+    "pontuacao": 10,
+    "uid": "w7T2wbhzDoNcV8P3AQBP1mlouwt1",
+    "nome": "Teste 6",
+    "ultimaPontuacao": 10
+  },
+  "wxp3T3GEScWgjL599SAtOFnmNLf1": {
+    "nome": "Eu",
+    "pontuacao": 30,
+    "uid": "wxp3T3GEScWgjL599SAtOFnmNLf1",
+    "atualizadoEm": "2026-12-02T21:36:08.689Z",
+    "ultimaPontuacao": 30,
+    "partidas": 3
+  },
+  "xT3CSQMTshVoDv1NiEUnMC75opu1": {
+    "nome": "Teste 1",
+    "uid": "xT3CSQMTshVoDv1NiEUnMC75opu1",
+    "atualizadoEm": "2026-12-06T22:26:40.298Z",
+    "ultimaPontuacao": 60,
+    "partidas": 1,
+    "pontuacao": 60
+  }
+}
